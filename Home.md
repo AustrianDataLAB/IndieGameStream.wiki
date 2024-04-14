@@ -9,9 +9,8 @@ An exemplary ADR can be found in `/adr/01011900-example.md`.
 
 ### Branch naming
 
-feature/IssueId-ShortName/PartName
-
-bug/IssueId-ShortName/PartName
+`feature/<IssueId>-<ShortName>/<PartName>`
+`bug/<IssueId>-<ShortName>/<PartName>`
 
 ### Merging
 
