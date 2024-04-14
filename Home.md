@@ -5,6 +5,7 @@
 ### Branch naming
 
 feature/<IssueId>-ShortName
+
 bug/<IssueId>-ShortName
 
 ### Merging
