@@ -4,9 +4,9 @@
 
 ### Branch naming
 
-feature/IssueId-ShortName
+feature/IssueId-ShortName-PartName
 
-bug/IssueId-ShortName
+bug/IssueId-ShortName-PartName
 
 ### Merging
 
