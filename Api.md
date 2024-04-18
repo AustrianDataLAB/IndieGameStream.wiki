@@ -25,6 +25,7 @@
 > | `405`         | `text/html;charset=utf-8`         | `{"code":"405","message":"Method not allowed"}`                     |
 > | `409`         | `application/json`                | `{"code":"409","message":"Game is already existing"}`               |
 > | `500`         | `application/json`                | `{"code":"500","message":"Internal Server Error"}`                  |
+> | `504`         | `application/json`                | `{"code":"504","message":"Kubernetes Control Server not reachable"}`|
 
 ##### Example cURL
 tbd
@@ -52,6 +53,7 @@ tbd
 > | `405`         | `text/html;charset=utf-8`         | `{"code":"405","message":"Method not allowed"}`                     |
 > | `409`         | `application/json`                | `{"code":"409","message":"Game is already existing"}`               |
 > | `500`         | `application/json`                | `{"code":"500","message":"Internal Server Error"}`                  |
+> | `504`         | `application/json`                | `{"code":"504","message":"Kubernetes Control Server not reachable"}`|
 
 ##### Example cURL
 tbd
@@ -75,10 +77,11 @@ tbd
 
 > | http code     | content-type                      | response                                                            |
 > |---------------|-----------------------------------|---------------------------------------------------------------------|
-> | `200`         | `application/json`                | `{"name":"example","status":"installing"}`                          |
+> | `200`         | `application/json`                | `{"name":"example","status":"installing","url":"https://example.com"}|
 > | `405`         | `text/html;charset=utf-8`         | `{"code":"405","message":"Method not allowed"}`                     |
 > | `404`         | `application/json`                | `{"code":"404","message":"Game not found"}`                         |
 > | `500`         | `application/json`                | `{"code":"500","message":"Internal Server Error"}`                  |
+> | `504`         | `application/json`                | `{"code":"504","message":"Kubernetes Control Server not reachable"}`|
 
 ##### Example cURL
 tbd
@@ -106,6 +109,7 @@ tbd
 > | `405`         | `text/html;charset=utf-8`         | `{"code":"405","message":"Method not allowed"}`                     |
 > | `404`         | `application/json`                | `{"code":"404","message":"Game not found"}`                         |
 > | `500`         | `application/json`                | `{"code":"500","message":"Internal Server Error"}`                  |
+> | `504`         | `application/json`                | `{"code":"504","message":"Kubernetes Control Server not reachable"}`|
 
 ##### Example cURL
 tbd
