@@ -30,7 +30,7 @@ Request body is a file
 > | `504`     | `application/json`        |                                   | `{"message":"Kubernetes Control Server not reachable"}`|
 
 ##### Example cURL
-tbd
+`curl --location 'http://localhost:8080/games/' --form 'file=@"Downloads/Awakening.nes"'`
 
 </details>
 
@@ -51,19 +51,19 @@ tbd
 
 > | http code | content-type             | response header | response body                                                       |
 > |-----------|--------------------------|-----------------|---------------------------------------------------------------------|
-> | `200`     | `application/json`       |                 | `"games:"[{"uuid":"16ae9a94-bbdc-4310-bf9c-36ea98c11fc9","name":"example"}]`                                  |
+> | `200`     | `application/json`       |                 | `"games:"[{"id": "5f31ba81-d41c-4b9c-ab1c-c90ceb07e5a3","title": "Mock1","storageLocation": "Mock1","status": "installed","url": "https://localhost:4200"},{"id": "92db29ed-54bb-4f40-aa03-2edca26974c6","title": "Mock2","storageLocation": "Mock2","status": "installed","url": "https://localhost:4200"}]`                                  |
 > | `405`     | `text/html;charset=utf-8`|                 | `{"message":"Method not allowed"}`                     |
 > | `500`     | `application/json`       |                 | `{"message":"Internal Server Error"}`                  |
 > | `504`     | `application/json`       |                 | `{"message":"Kubernetes Control Server not reachable"}`|
 
 ##### Example cURL
-tbd
+`curl --location 'http://localhost:8080/games/'`
 
 </details>
 
 ------------------------------------------------------------------------------------------
 
-#### Get the status of a game
+#### Get a specific game
 
 <details>
  <summary><code>GET</code> <code><b>/games/{id}/</b></code></summary>
@@ -78,14 +78,14 @@ tbd
 
 > | http code | content-type              | response header | response body                                                        |
 > |-----------|---------------------------|-----------------|----------------------------------------------------------------------|
-> | `200`     | `application/json`        |                 | `{"uuid":"16ae9a94-bbdc-4310-bf9c-36ea98c11fc9","name":"example","status":"installing","url":"https://example.com"}`|
+> | `200`     | `application/json`        |                 | `{"id": "5abbf73d-f1bd-4fa5-8c38-5348a23ed465","title": "Mock","storageLocation": "Mock","status": "installed","url": "https://localhost:4200"}`|
 > | `405`     | `application/json` |                 | `{"message":"Method not allowed"}`                      |
 > | `404`     | `application/json`        |                 | `{"message":"Game not found"}`                          |
 > | `500`     | `application/json`        |                 | `{"message":"{reason}"}`                   |
 > | `504`     | `application/json`        |                 | `{"message":"Kubernetes Control Server not reachable"}` |
 
 ##### Example cURL
-tbd
+`curl --location 'http://localhost:8080/games/5abbf73d-f1bd-4fa5-8c38-5348a23ed465'`
 
 </details>
 
@@ -113,7 +113,7 @@ tbd
 > | `504`     | `application/json`        |                 | `{"message":"Kubernetes Control Server not reachable"}`|
 
 ##### Example cURL
-tbd
+`curl --location --request DELETE 'http://localhost:8080/games/5abbf73d-f1bd-4fa5-8c38-5348a23ed465'`
 
 </details>
 
