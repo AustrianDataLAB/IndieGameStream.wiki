@@ -27,7 +27,7 @@ Request body is a file
 > | `405`     | `application/json` |                                   | `{"message":"Method not allowed"}`                     |
 > | `409`     | `application/json`        |                                   | `{"message":"Game is already existing"}`               |
 > | `500`     | `application/json`        |                                   | `{"message":"{reason}"}`                  |
-> | `504`     | `application/json`        |                                   | `{,"message":"Kubernetes Control Server not reachable"}`|
+> | `504`     | `application/json`        |                                   | `{"message":"Kubernetes Control Server not reachable"}`|
 
 ##### Example cURL
 tbd
@@ -107,10 +107,10 @@ tbd
 > | http code | content-type              | response header | response body                                                       |
 > |-----------|---------------------------|-----------------|---------------------------------------------------------------------|
 > | `204`     | `text/html;charset=utf-8` |                 |                                                                     |
-> | `405`     | `application/json` |                 | `{"code":"405","message":"Method not allowed"}`                     |
-> | `404`     | `application/json`        |                 | `{"code":"404","message":"Game not found"}`                         |
-> | `500`     | `application/json`        |                 | `{"code":"500","message":"{reason}"}`                  |
-> | `504`     | `application/json`        |                 | `{"code":"504","message":"Kubernetes Control Server not reachable"}`|
+> | `405`     | `application/json`        |                 | `"message":"Method not allowed"}`                     |
+> | `404`     | `application/json`        |                 | `{"message":"Game not found"}`                         |
+> | `500`     | `application/json`        |                 | `{"message":"{reason}"}`                  |
+> | `504`     | `application/json`        |                 | `{"message":"Kubernetes Control Server not reachable"}`|
 
 ##### Example cURL
 tbd
