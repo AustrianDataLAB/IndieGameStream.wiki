@@ -13,7 +13,7 @@
 
 > | name      |  type     | data type               | description                                                           |
 > |-----------|-----------|-------------------------|-----------------------------------------------------------------------|
-> |           |           |                         |                                                                       |
+> | title     | required  | string                  |   Title of the uploaded game                                          |
 
 ##### Request Body
 Request body is a file
@@ -30,7 +30,8 @@ Request body is a file
 > | `504`     | `application/json`        |                                   | `{"message":"Kubernetes Control Server not reachable"}`|
 
 ##### Example cURL
-`curl --location 'http://localhost:8080/games/' --form 'file=@"Downloads/Awakening.nes"'`
+`curl --location 'http://localhost:8080/games/?title=FirstUpload' \
+--form 'file=@"/C:/Users/Kai/Downloads/Alwa'\''s Awakening (Demo).nes"''`
 
 </details>
 
