@@ -83,6 +83,7 @@ Request body is a file
 > |-----------|---------------------------|-----------------|----------------------------------------------------------------------|
 > | `200`     | `application/json`        |                 | `{"id": "5abbf73d-f1bd-4fa5-8c38-5348a23ed465","title": "Mock","status": "installed","url": "https://localhost:4200"}`|
 > | `401`     | `application/json`        |                                   | `{"message":"invalid token"}`                            |
+> | `403`     | `application/json`        |                                   | `{"message":"You don't have permission to access this resource"}`                           |
 > | `405`     | `application/json` |                 | `{"message":"Method not allowed"}`                      |
 > | `404`     | `application/json`        |                 | `{"message":"Game not found"}`                          |
 > | `500`     | `application/json`        |                 | `{"message":"{reason}"}`                   |
