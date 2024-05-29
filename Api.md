@@ -24,7 +24,7 @@ Request body is a file
 > |-----------|---------------------------|-----------------------------------|---------------------------------------------------------------------|
 > | `201`     | `text/plain;charset=UTF-8`| `content-location: /games/{uuid}` |                                                                 |
 > | `400`     | `application/json`        |                                   | `{"message":"{reason}"}`                            |
-> | `401`     | `application/json`        |                                   | `{"message":"invalid token"}`                            |
+> | `401`     | `application/json`        |                                   | `{"message":"Invalid token"}`                            |
 > | `405`     | `application/json` |                                   | `{"message":"Method not allowed"}`                     |
 > | `409`     | `application/json`        |                                   | `{"message":"Game is already existing"}`               |
 > | `500`     | `application/json`        |                                   | `{"message":"{reason}"}`                  |
@@ -54,7 +54,7 @@ Request body is a file
 > | http code | content-type             | response header | response body                                                       |
 > |-----------|--------------------------|-----------------|---------------------------------------------------------------------|
 > | `200`     | `application/json`       |                 | `"games:"[{"id": "5f31ba81-d41c-4b9c-ab1c-c90ceb07e5a3","title": "Mock1","status": "installed","url": "https://localhost:4200"},{"id": "92db29ed-54bb-4f40-aa03-2edca26974c6","title": "Mock2","status": "installed","url": "https://localhost:4200"}]`                                  |
-> | `401`     | `application/json`        |                                   | `{"message":"invalid token"}`                            |
+> | `401`     | `application/json`        |                                   | `{"message":"Invalid token"}`                            |
 > | `405`     | `text/html;charset=utf-8`|                 | `{"message":"Method not allowed"}`                     |
 > | `500`     | `application/json`       |                 | `{"message":"Internal Server Error"}`                  |
 > | `504`     | `application/json`       |                 | `{"message":"Kubernetes Control Server not reachable"}`|
@@ -82,7 +82,7 @@ Request body is a file
 > | http code | content-type              | response header | response body                                                        |
 > |-----------|---------------------------|-----------------|----------------------------------------------------------------------|
 > | `200`     | `application/json`        |                 | `{"id": "5abbf73d-f1bd-4fa5-8c38-5348a23ed465","title": "Mock","status": "installed","url": "https://localhost:4200"}`|
-> | `401`     | `application/json`        |                                   | `{"message":"invalid token"}`                            |
+> | `401`     | `application/json`        |                                   | `{"message":"Invalid token"}`                            |
 > | `403`     | `application/json`        |                                   | `{"message":"You don't have permission to access this resource"}`                           |
 > | `405`     | `application/json` |                 | `{"message":"Method not allowed"}`                      |
 > | `404`     | `application/json`        |                 | `{"message":"Game not found"}`                          |
@@ -112,7 +112,7 @@ Request body is a file
 > | http code | content-type              | response header | response body                                                       |
 > |-----------|---------------------------|-----------------|---------------------------------------------------------------------|
 > | `204`     | `text/html;charset=utf-8` |                 |                                                                     |
-> | `401`     | `application/json`        |                                   | `{"message":"invalid token"}`                            |
+> | `401`     | `application/json`        |                                   | `{"message":"Invalid token"}`                            |
 > | `405`     | `application/json`        |                 | `{"message":"Method not allowed"}`                     |
 > | `404`     | `application/json`        |                 | `{"message":"Game not found"}`                         |
 > | `500`     | `application/json`        |                 | `{"message":"{reason}"}`                  |
